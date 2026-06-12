@@ -72,3 +72,8 @@
 # natija = sorted(mahsulotlar, key=lambda x: x[1])
 #
 # print(natija)
+# 6, 3, 45, 23]
+# b = a
+# del a
+# print(b)
+# a = [4 ,
