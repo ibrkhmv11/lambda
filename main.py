@@ -77,3 +77,44 @@
 # del a
 # print(b)
 # a = [4 ,
+
+# gap = "kjvakjsj joojnajonv".split()
+#
+# natija = sorted(gap,lambda : len(x)) x
+
+# gap = 'kjvakjsj joojnajonv'.split()
+# q = lambda x: len(x)
+# natija = sorted(gap, key = q)
+# print(natija)
+
+#                             fibonachi sonlar
+# a = 0
+# b = 1
+#
+# while a <= 10:
+#     print(a)
+#     a , b= b ,a + b
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
